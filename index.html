@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="calculator">
+        <h1>Calculadora</h1>
+        <output id="display" class="display" aria-live="polite">0</output>
+
+        <div class="keypad" aria-label="Teclado da calculadora">
+            <button type="button" class="clear">C</button>
+            <button type="button" class="operator">÷</button>
+            <button type="button" class="operator">×</button>
+            <button type="button" class="operator">−</button>
+
+            <button type="button" class="digit">7</button>
+            <button type="button" class="digit">8</button>
+            <button type="button" class="digit">9</button>
+            <button type="button" class="operator">+</button>
+
+            <button type="button" class="digit">4</button>
+            <button type="button" class="digit">5</button>
+            <button type="button" class="digit">6</button>
+            <button type="button" class="equals">=</button>
+
+            <button type="button" class="digit">1</button>
+            <button type="button" class="digit">2</button>
+            <button type="button" class="digit">3</button>
+            <button type="button" class="digit">0</button>
+
+            <span class="empty-key"></span>
+            <button type="button" class="decimal">.</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
